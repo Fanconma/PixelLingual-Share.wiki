@@ -1,0 +1,1 @@
+感谢阅读 PixelLingual Share Wiki 。更多内容请前往 [PixelLingual Share](https://share.pixellingual.com/) 查看。
